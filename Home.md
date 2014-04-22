@@ -6,7 +6,7 @@ OpenHemp is a platform for sharing information about hemp use. The aim is to enc
 
 * [Building with hemp](4.0 Building with hemp)
 
-Information about editing the wiki is [here](1.0 Using the OpenHemp wiki). Chat and comments can be done through [here](https://github.com/MikeBarcl/OpenHemp/issues)
+Information about editing the wiki is [here](1.0 Edit the OpenHemp wiki). Chat and comments can be done through [here](https://github.com/MikeBarcl/OpenHemp/issues)
 
 ![hemp](https://github.com/MikeBarcl/OpenHemp/raw/master/images/hemp.jpeg)  
 <!---
