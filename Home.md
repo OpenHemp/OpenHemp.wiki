@@ -5,6 +5,7 @@ OpenHemp is a platform for sharing information about hemp use. The aim is to enc
 * Processing hemp
 
 * Building with Hemp
+
 information about editing the wiki is [here](1.0 Using the OpenHemp wiki)
 
 ![hemp](https://github.com/MikeBarcl/OpenHemp/raw/master/images/hemp.jpeg)  
