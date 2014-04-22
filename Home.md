@@ -2,9 +2,9 @@ OpenHemp is a platform for sharing information about hemp use. The aim is to enc
 
 * [Growing hemp](2.0 Growing Hemp)
 
-* Processing hemp
+* [Processing hemp](3.0 Processing hemp)
 
-* Building with Hemp
+* [Building with Hemp](4.0 Building with hemp)
 
 Information about editing the wiki is [here](1.0 Using the OpenHemp wiki). Chat and comments can be done through [here](https://github.com/MikeBarcl/OpenHemp/issues)
 
