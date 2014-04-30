@@ -13,6 +13,6 @@ There is a full list of [contents](https://github.com/OpenHemp/OpenHemp/wiki/_pa
 
 * [The introduction to Open Hemp Platform](https://github.com/OpenHemp/OpenHemp/wiki/.0_Basics_and_purpose_of_Open_Hemp_Platform)
 
-* [Decortication](https://github.com/OpenHemp/OpenHemp/wiki/4.0_Processing_hemp)
+* [About Decortication](https://github.com/OpenHemp/OpenHemp/wiki/4.0_Processing_hemp)
 
 * [Simulating the Hygrothemal performance of Hemp-lime](https://github.com/OpenHemp/OpenHemp/wiki/5.2_Simulating_the_Hygrothemal_performance_of_Hemp-lime)
