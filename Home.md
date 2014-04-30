@@ -1,5 +1,5 @@
 #Open Hemp
-OpenHemp is a platform for sharing information about hemp use. The aim is to encourage the wider use of this sustainable material. Information about the Farming, Processing, Building with hemp and Using hemp for Food are invited.
+OpenHemp is a platform for sharing information about hemp use. The aim is to encourage the wider use of this sustainable material. Information about the Farming, Processing, Building with Hemp and Using Hemp for Food are invited.
 
 Information about editing the wiki is [here](https://github.com/OpenHemp/OpenHemp/wiki/1.0_Edit_the_OpenHemp_wiki). Chat and comments can be done through [here](https://github.com/MikeBarcl/OpenHemp/issues)
 
