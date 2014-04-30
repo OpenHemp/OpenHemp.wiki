@@ -9,7 +9,7 @@ image from http://www.collective-evolution.com/2013/01/06/hemp-could-the-us-make
 -->
 
 ##Table of contents
-There is a full list of [contents](https://github.com/OpenHemp/OpenHemp/wiki/_pages) but some highlights are
+There is a full list of [contents](https://github.com/OpenHemp/OpenHemp/wiki/_pages). Some highlights are:
 
 * [The introduction to Open Hemp Platform](https://github.com/OpenHemp/OpenHemp/wiki/.0_Basics_and_purpose_of_Open_Hemp_Platform)
 
