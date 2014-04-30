@@ -9,9 +9,10 @@ image from http://www.collective-evolution.com/2013/01/06/hemp-could-the-us-make
 -->
 
 ##Table of contents
+There is a full list of [contents](https://github.com/OpenHemp/OpenHemp/wiki/_pages) but some highlights are
 
-* [Growing hemp](2.0 Growing Hemp)
+* [The introduction to Open Hemp Platform](https://github.com/OpenHemp/OpenHemp/wiki/.0_Basics_and_purpose_of_Open_Hemp_Platform)
 
-* [Processing hemp](3.0 Processing hemp)
+* [Decortication](https://github.com/OpenHemp/OpenHemp/wiki/4.0_Processing_hemp)
 
-* [Building with hemp](4.0 Building with hemp)
+* [Simulating the Hygrothemal performance of Hemp-lime](https://github.com/OpenHemp/OpenHemp/wiki/5.2_Simulating_the_Hygrothemal_performance_of_Hemp-lime)
